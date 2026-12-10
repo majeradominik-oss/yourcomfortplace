@@ -3,7 +3,7 @@ title: Spokojenost
 description: Spokojíme se vůbec někdy s něčím?
 pubDate: 2026-11-21
 category: Wellness
-heroImage: /images/uploads/img_0162.jpeg
+heroImage: /images/uploads/img_1156.jpg
 ---
 Spokojíme se vůbec někdy s něčím?
 Myslím, že to známe všichni. Něco si přejeme, dosáhneme toho, máme chvíli radost a už už si přejeme zase něco jiného.
